@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adithya Amaresha | Bio-data</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header no-print">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-monogram">AA</span>
+                <span class="brand-name">Adithya Amaresha</span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="resume.html" class="nav-link">Resume</a>
+                <a href="biodata.html" class="nav-link active">Bio-data</a>
+                <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode" title="Switch theme">
+                    <span class="theme-icon" aria-hidden="true">&#9790;</span>
+                    <span class="theme-label">Dark</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <div class="toolbar no-print">
+            <div>
+                <h2 class="toolbar-title">Personal Bio-data</h2>
+                <p class="toolbar-sub">Fields marked as placeholders can be customized directly in the browser before printing.</p>
+            </div>
+            <div class="toolbar-actions">
+                <button type="button" id="toggleEditBiodata" class="btn btn-secondary">Customize Placeholders</button>
+                <button type="button" id="resetBiodata" class="btn btn-secondary hidden">Reset Defaults</button>
+                <button type="button" id="printPageBtn" class="btn btn-primary">Print / Save PDF</button>
+            </div>
+        </div>
+
+        <div id="biodataEditNotice" class="info-banner hidden no-print" role="status">
+            <strong>Edit Mode Active:</strong> Update any placeholder below. Changes save automatically in your browser and appear cleanly when printed.
+        </div>
+
+        <article class="document-sheet biodata-sheet">
+            <header class="doc-header">
+                <h1>BIO-DATA</h1>
+                <p class="doc-subtitle">Adithya Amaresha &mdash; B.E. Computer Science &amp; Engineering</p>
+            </header>
+
+            <!-- Personal Details -->
+            <section class="doc-section">
+                <h2 class="doc-heading">Personal Particulars</h2>
+                <table class="biodata-table">
+                    <tbody>
+                        <tr>
+                            <th>Full Name</th>
+                            <td>Adithya Amaresha</td>
+                        </tr>
+                        <tr>
+                            <th>Date of Birth</th>
+                            <td class="editable-cell" data-field="dob" data-placeholder="[Update Date of Birth, e.g., DD Month YYYY]">[Update Date of Birth, e.g., DD Month YYYY]</td>
+                        </tr>
+                        <tr>
+                            <th>Gender</th>
+                            <td class="editable-cell" data-field="gender" data-placeholder="[Update Gender]">[Update Gender]</td>
+                        </tr>
+                        <tr>
+                            <th>Father's Name</th>
+                            <td class="editable-cell" data-field="fatherName" data-placeholder="[Update Father's Name]">[Update Father's Name]</td>
+                        </tr>
+                        <tr>
+                            <th>Mother's Name</th>
+                            <td class="editable-cell" data-field="motherName" data-placeholder="[Update Mother's Name]">[Update Mother's Name]</td>
+                        </tr>
+                        <tr>
+                            <th>Nationality</th>
+                            <td class="editable-cell" data-field="nationality" data-placeholder="[Update Nationality, e.g., Indian]">[Update Nationality, e.g., Indian]</td>
+                        </tr>
+                        <tr>
+                            <th>Marital Status</th>
+                            <td class="editable-cell" data-field="maritalStatus" data-placeholder="[Update Marital Status, e.g., Unmarried]">[Update Marital Status, e.g., Unmarried]</td>
+                        </tr>
+                        <tr>
+                            <th>Languages Known</th>
+                            <td class="editable-cell" data-field="languagesKnown" data-placeholder="[Update Languages, e.g., English, Kannada, Hindi]">[Update Languages, e.g., English, Kannada, Hindi]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Contact & Address -->
+            <section class="doc-section">
+                <h2 class="doc-heading">Contact Information</h2>
+                <table class="biodata-table">
+                    <tbody>
+                        <tr>
+                            <th>Phone Number</th>
+                            <td>+91 9535995822</td>
+                        </tr>
+                        <tr>
+                            <th>Email Address</th>
+                            <td><a href="mailto:adithyaamaresh@gmail.com">adithyaamaresh@gmail.com</a></td>
+                        </tr>
+                        <tr>
+                            <th>GitHub Profile</th>
+                            <td><a href="https://github.com/adithyaamaresh-cmd" target="_blank" rel="noopener noreferrer">github.com/adithyaamaresh-cmd</a></td>
+                        </tr>
+                        <tr>
+                            <th>Current Location</th>
+                            <td>Bengaluru, Karnataka</td>
+                        </tr>
+                        <tr>
+                            <th>Permanent Address</th>
+                            <td class="editable-cell" data-field="permanentAddress" data-placeholder="[Update Permanent Residential Address]">[Update Permanent Residential Address]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Academic & Skills Summary -->
+            <section class="doc-section">
+                <h2 class="doc-heading">Educational &amp; Technical Profile</h2>
+                <table class="biodata-table">
+                    <tbody>
+                        <tr>
+                            <th>Current Degree</th>
+                            <td>Bachelor of Engineering (B.E.) in Computer Science &amp; Engineering</td>
+                        </tr>
+                        <tr>
+                            <th>Institution</th>
+                            <td>Bangalore Institute of Technology, Bengaluru</td>
+                        </tr>
+                        <tr>
+                            <th>Academic Standing</th>
+                            <td>5th Semester &bull; CGPA: 8.4</td>
+                        </tr>
+                        <tr>
+                            <th>Key Technical Skills</th>
+                            <td>Python, C, C++, Java, JavaScript, React.js, FastAPI, PostgreSQL, SQLite, Leaflet.js, Git &amp; GitHub</td>
+                        </tr>
+                        <tr>
+                            <th>Certification</th>
+                            <td>Python Fundamentals &ndash; Infosys Springboard</td>
+                        </tr>
+                        <tr>
+                            <th>Personal Strengths</th>
+                            <td>Problem-solving, Adaptability, Teamwork, Willingness to learn</td>
+                        </tr>
+                        <tr>
+                            <th>Hobbies &amp; Interests</th>
+                            <td class="editable-cell" data-field="hobbies" data-placeholder="[Update Hobbies &amp; Interests]">[Update Hobbies &amp; Interests]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Declaration -->
+            <section class="doc-section">
+                <h2 class="doc-heading">Declaration</h2>
+                <p class="declaration-text">
+                    I hereby declare that the information furnished above is true, complete, and accurate to the best of my
+                    knowledge and belief.
+                </p>
+                <div class="signature-row">
+                    <div>
+                        <p><strong>Place:</strong> Bengaluru, Karnataka</p>
+                        <p><strong>Date:</strong> <span class="editable-cell inline-edit" data-field="declarationDate" data-placeholder="[DD/MM/YYYY]">[DD/MM/YYYY]</span></p>
+                    </div>
+                    <div class="signature-block">
+                        <span class="sig-line"></span>
+                        <strong>Adithya Amaresha</strong>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer class="site-footer no-print">
+        <div class="container footer-inner">
+            <p>&copy; <span id="currentYear">2026</span> Adithya Amaresha &bull; Multi-page Resume &amp; Bio-data Website</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

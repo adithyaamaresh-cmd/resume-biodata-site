@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adithya Amaresha | Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header no-print">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-monogram">AA</span>
+                <span class="brand-name">Adithya Amaresha</span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="resume.html" class="nav-link active">Resume</a>
+                <a href="biodata.html" class="nav-link">Bio-data</a>
+                <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode" title="Switch theme">
+                    <span class="theme-icon" aria-hidden="true">&#9790;</span>
+                    <span class="theme-label">Dark</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <div class="toolbar no-print">
+            <div>
+                <h2 class="toolbar-title">Curriculum Vitae / Resume</h2>
+                <p class="toolbar-sub">Filter technical skills interactively or print a clean PDF copy.</p>
+            </div>
+            <div class="toolbar-actions">
+                <a href="biodata.html" class="btn btn-secondary">Switch to Bio-data</a>
+                <button type="button" id="printPageBtn" class="btn btn-primary">Print / Save PDF</button>
+            </div>
+        </div>
+
+        <article class="document-sheet">
+            <!-- Resume Header -->
+            <header class="doc-header">
+                <h1>ADITHYA AMARESHA</h1>
+                <p class="doc-subtitle">B.E. Computer Science and Engineering Student</p>
+                <div class="doc-contact-line">
+                    <span>+91 9535995822</span>
+                    <span class="sep">|</span>
+                    <a href="mailto:adithyaamaresh@gmail.com">adithyaamaresh@gmail.com</a>
+                    <span class="sep">|</span>
+                    <span>Bengaluru, Karnataka</span>
+                    <span class="sep">|</span>
+                    <a href="https://github.com/adithyaamaresh-cmd" target="_blank" rel="noopener noreferrer">github.com/adithyaamaresh-cmd</a>
+                </div>
+            </header>
+
+            <!-- Summary -->
+            <section class="doc-section">
+                <h2 class="doc-heading">Summary</h2>
+                <p>
+                    Computer Science student at Bangalore Institute of Technology (CGPA 8.4) with hands-on experience
+                    building full-stack applications using React, FastAPI and PostgreSQL, including geospatial services
+                    and a weighted matching algorithm. Seeking opportunities to apply software engineering and
+                    problem-solving skills to practical problems.
+                </p>
+            </section>
+
+            <!-- Education -->
+            <section class="doc-section">
+                <h2 class="doc-heading">Education</h2>
+                <div class="entry-row">
+                    <div>
+                        <h3 class="entry-title">Bachelor of Engineering, Computer Science and Engineering</h3>
+                        <p class="entry-org">Bangalore Institute of Technology, Bengaluru</p>
+                    </div>
+                    <div class="entry-meta">
+                        <strong>CGPA: 8.4</strong>
+                        <span>Currently in 5th Semester</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Skills -->
+            <section class="doc-section">
+                <div class="heading-with-controls">
+                    <h2 class="doc-heading">Technical Skills</h2>
+                    <div class="filter-bar no-print" id="skillFilters" role="group" aria-label="Filter skills by category">
+                        <button type="button" class="filter-pill active" data-filter="all">All</button>
+                        <button type="button" class="filter-pill" data-filter="languages">Languages</button>
+                        <button type="button" class="filter-pill" data-filter="web">Web &amp; Backend</button>
+                        <button type="button" class="filter-pill" data-filter="geo">Databases &amp; Geospatial</button>
+                        <button type="button" class="filter-pill" data-filter="other">Other</button>
+                    </div>
+                </div>
+
+                <div class="skills-list">
+                    <div class="skill-group" data-category="languages">
+                        <span class="skill-cat">Languages:</span>
+                        <div class="skill-tags">
+                            <span class="skill-chip">Python</span>
+                            <span class="skill-chip">C</span>
+                            <span class="skill-chip">C++</span>
+                            <span class="skill-chip">Java</span>
+                            <span class="skill-chip">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group" data-category="web">
+                        <span class="skill-cat">Web and Backend:</span>
+                        <div class="skill-tags">
+                            <span class="skill-chip">React.js</span>
+                            <span class="skill-chip">FastAPI</span>
+                            <span class="skill-chip">REST APIs</span>
+                            <span class="skill-chip">Axios</span>
+                            <span class="skill-chip">HTML</span>
+                            <span class="skill-chip">CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group" data-category="geo">
+                        <span class="skill-cat">Databases and Geospatial:</span>
+                        <div class="skill-tags">
+                            <span class="skill-chip">PostgreSQL</span>
+                            <span class="skill-chip">SQLite</span>
+                            <span class="skill-chip">Leaflet.js</span>
+                            <span class="skill-chip">OpenStreetMap</span>
+                            <span class="skill-chip">Nominatim</span>
+                            <span class="skill-chip">OSRM</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group" data-category="other">
+                        <span class="skill-cat">Other:</span>
+                        <div class="skill-tags">
+                            <span class="skill-chip">Google Gemini API</span>
+                            <span class="skill-chip">Git and GitHub</span>
+                            <span class="skill-chip">Postman</span>
+                            <span class="skill-chip">Verilog</span>
+                            <span class="skill-chip">Cadence Virtuoso</span>
+                            <span class="skill-chip">Data Structures and Algorithms</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section class="doc-section" id="projects">
+                <h2 class="doc-heading">Projects</h2>
+
+                <div class="project-entry">
+                    <div class="entry-row">
+                        <div>
+                            <h3 class="entry-title">RouteNinja &ndash; Smart and Explainable Route Optimization System</h3>
+                            <p class="entry-stack">React, FastAPI, PostgreSQL, Nominatim, OSRM, Leaflet.js</p>
+                        </div>
+                        <div class="entry-meta">
+                            <span>B.Tech Minor Project, BIT (2026&ndash;27)</span>
+                        </div>
+                    </div>
+                    <ul class="bullet-list">
+                        <li>Owned the Geospatial &amp; Location Management module in a four-member team building a multi-stop delivery route planner.</li>
+                        <li>Built a FastAPI geocoding pipeline (Nominatim) with location validation, confidence scoring and PostgreSQL persistence.</li>
+                        <li>Integrated OSRM to generate road-network distance and duration matrices, exposed through REST endpoints for the optimization module.</li>
+                        <li>Developed a React and Leaflet interface for multi-address input, map markers and matrix display.</li>
+                    </ul>
+                </div>
+
+                <div class="project-entry">
+                    <div class="entry-row">
+                        <div>
+                            <h3 class="entry-title">REBUILD AI &ndash; Construction Material Reuse Platform</h3>
+                            <p class="entry-stack">React, Vite, FastAPI, SQLite, Google Gemini API</p>
+                        </div>
+                        <div class="entry-meta">
+                            <span>Hackathon Project</span>
+                        </div>
+                    </div>
+                    <ul class="bullet-list">
+                        <li>Built the FastAPI and SQLite backend covering listings, transactions and an impact dashboard for a marketplace connecting sellers and buyers of leftover construction materials.</li>
+                        <li>Implemented a weighted matching algorithm scoring type, quantity, distance (Haversine), condition and budget to rank listings.</li>
+                        <li>Worked with the team on Gemini-based material image classification and a condition checklist grading reuse readiness.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Certification & Strengths -->
+            <section class="doc-section">
+                <h2 class="doc-heading">Certification and Strengths</h2>
+                <div class="two-line-meta">
+                    <p><strong>Certification:</strong> Python Fundamentals &ndash; Infosys Springboard</p>
+                    <p><strong>Strengths:</strong> Problem-solving &bull; Adaptability &bull; Teamwork &bull; Willingness to learn</p>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer class="site-footer no-print">
+        <div class="container footer-inner">
+            <p>&copy; <span id="currentYear">2026</span> Adithya Amaresha &bull; Multi-page Resume &amp; Bio-data Website</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

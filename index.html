@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adithya Amaresha | Home — Resume &amp; Bio-data</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header no-print">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-monogram">AA</span>
+                <span class="brand-name">Adithya Amaresha</span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="resume.html" class="nav-link">Resume</a>
+                <a href="biodata.html" class="nav-link">Bio-data</a>
+                <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode" title="Switch theme">
+                    <span class="theme-icon" aria-hidden="true">&#9790;</span>
+                    <span class="theme-label">Dark</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <!-- Hero Profile Card -->
+        <section class="hero-card">
+            <div class="hero-top">
+                <div class="avatar-circle" aria-hidden="true">AA</div>
+                <div class="hero-info">
+                    <span class="pill-badge">5th Semester &bull; CGPA 8.4</span>
+                    <h1>Adithya Amaresha</h1>
+                    <p class="hero-role">B.E. Computer Science and Engineering Student &bull; Bangalore Institute of Technology, Bengaluru</p>
+                </div>
+            </div>
+
+            <p class="hero-summary">
+                Computer Science student at Bangalore Institute of Technology with hands-on experience building
+                full-stack applications using React, FastAPI, and PostgreSQL, including geospatial services and a
+                weighted matching algorithm. Seeking opportunities to apply software engineering and problem-solving
+                skills to practical problems.
+            </p>
+
+            <div class="contact-strip">
+                <a href="tel:+919535995822" class="contact-chip">+91 9535995822</a>
+                <a href="mailto:adithyaamaresh@gmail.com" class="contact-chip">adithyaamaresh@gmail.com</a>
+                <span class="contact-chip">Bengaluru, Karnataka</span>
+                <a href="https://github.com/adithyaamaresh-cmd" target="_blank" rel="noopener noreferrer" class="contact-chip">github.com/adithyaamaresh-cmd</a>
+            </div>
+
+            <div class="hero-actions">
+                <a href="resume.html" class="btn btn-primary">View Full Resume</a>
+                <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+            </div>
+        </section>
+
+        <!-- Page Navigation Cards -->
+        <section class="section-block">
+            <h2 class="section-title">Explore Pages</h2>
+            <div class="grid-2">
+                <article class="card hover-card">
+                    <div class="card-kicker">Page 01</div>
+                    <h3>Academic &amp; Technical Resume</h3>
+                    <p>
+                        Detailed overview of my education at BIT Bengaluru, technical stack (Python, C/C++, Java,
+                        JavaScript, React, FastAPI, PostgreSQL), featured engineering projects, and certifications.
+                    </p>
+                    <a href="resume.html" class="text-link">Open Resume Page &rarr;</a>
+                </article>
+
+                <article class="card hover-card">
+                    <div class="card-kicker">Page 02</div>
+                    <h3>Personal Bio-data</h3>
+                    <p>
+                        Structured personal profile with academic, contact, and declaration sections. Includes an
+                        interactive browser editor to fill in or print personal fields cleanly.
+                    </p>
+                    <a href="biodata.html" class="text-link">Open Bio-data Page &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Featured Highlights -->
+        <section class="section-block">
+            <div class="section-header-row">
+                <h2 class="section-title">Featured Projects &amp; Highlights</h2>
+                <a href="resume.html#projects" class="text-link">Full details in Resume &rarr;</a>
+            </div>
+
+            <div class="grid-2">
+                <article class="card">
+                    <span class="meta-tag">B.Tech Minor Project &bull; BIT (2026–27)</span>
+                    <h3>RouteNinja</h3>
+                    <p class="muted-sub">Smart and Explainable Route Optimization System</p>
+                    <p>
+                        Owned the Geospatial &amp; Location Management module with a FastAPI + Nominatim geocoding
+                        pipeline, OSRM road-network matrices, PostgreSQL persistence, and a React + Leaflet UI.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">OSRM</span>
+                        <span class="tech-tag">Leaflet.js</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="meta-tag">Hackathon Project</span>
+                    <h3>REBUILD AI</h3>
+                    <p class="muted-sub">Construction Material Reuse Platform</p>
+                    <p>
+                        Built the FastAPI &amp; SQLite backend, implemented a weighted matching algorithm (type, quantity,
+                        Haversine distance, condition, budget), and collaborated on Gemini material classification.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Vite</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">SQLite</span>
+                        <span class="tech-tag">Google Gemini API</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="grid-3">
+                <div class="card stat-card">
+                    <span class="stat-label">Education</span>
+                    <strong class="stat-value">B.E. CSE</strong>
+                    <span class="stat-note">CGPA 8.4 &bull; 5th Sem, BIT</span>
+                </div>
+                <div class="card stat-card">
+                    <span class="stat-label">Certification</span>
+                    <strong class="stat-value">Python Fundamentals</strong>
+                    <span class="stat-note">Infosys Springboard</span>
+                </div>
+                <div class="card stat-card">
+                    <span class="stat-label">Core Strengths</span>
+                    <strong class="stat-value">Problem-Solving</strong>
+                    <span class="stat-note">Adaptability &bull; Teamwork</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer no-print">
+        <div class="container footer-inner">
+            <p>&copy; <span id="currentYear">2026</span> Adithya Amaresha &bull; Multi-page Resume &amp; Bio-data Website</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
