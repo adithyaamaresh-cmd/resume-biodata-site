@@ -28,3 +28,4 @@ A clean, responsive multi-page static website containing a **Home Overview**, **
 4. Under **Build and deployment → Source**, choose **Deploy from a branch**, select **`main`** and **`/ (root)`**, and click **Save**.
 5. After 1–2 minutes, access your live site at:
    `https://adithyaamaresh-cmd.github.io/resume-biodata-site/`
+Refreshing GitHub Pages deployment.
